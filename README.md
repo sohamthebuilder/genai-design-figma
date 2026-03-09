@@ -68,7 +68,7 @@ In Cursor's chat, paste any Figma design URL and ask:
 
 The agent should call `get_design_context` (or similar MCP tools) and describe the contents of the file. If it works, you're connected.
 
----
+----
 
 ## Step 2 — Extract a Design System from Figma
 
