@@ -1,0 +1,51 @@
+/* Design system tokens (from Figma — Type Scale + Color Scheme) */
+:root {
+  --font-work-sans: "Work Sans", system-ui, sans-serif;
+
+  /* Brand */
+  --color-fuschia: #ed4b9e;
+  --color-iris: #4b4ded;
+  --color-iris-light: #efeffd;
+  --color-peach: #f3d9da;
+
+  /* Semantic */
+  --color-onyx: #0e0e2c;
+  --color-success: #31d0aa;
+
+  /* Text */
+  --color-text: #4a4a68;
+  --color-text-subtle: #8c8ca1;
+  --color-text-primary: var(--color-onyx);
+
+  /* Surfaces & UI */
+  --color-accent: #ecf1f4;
+  --color-light: #fafcfe;
+  --color-border: #e5e7eb;
+
+  /* Spacing (linear scale — 8px base) */
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-64: 64px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-work-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
