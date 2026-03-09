@@ -4,6 +4,9 @@ A reference project showing how to connect Figma's MCP server to Cursor IDE, ext
 
 The result is a **school admission form** (Greenwood Academy) built entirely from design tokens, typography, color, spacing, and component specs pulled from a Figma design system file.
 
+<img width="816" height="553" alt="Screenshot 2026-03-09 at 10 02 45 PM" src="https://github.com/user-attachments/assets/cc58c779-901d-45f1-aaf5-9a7e84f6621a" />
+
+
 ![React](https://img.shields.io/badge/React-19-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue) ![Vite](https://img.shields.io/badge/Vite-7-purple) ![Vitest](https://img.shields.io/badge/Tested_with-Vitest-green)
 
 ---
